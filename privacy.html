@@ -18,7 +18,7 @@ a{color:#147040}
 <h1>FreeCell: World Records</h1>
 <p class="meta">프리셀 World Record 챌린지<br>
 Developer · 개발자: KHAN Studio<br>
-Effective date · 시행일: 2026-11-28<br>
+Effective date · 시행일: 2026-12-01<br>
 Contact · 문의: myh02020303@gmail.com</p>
 <nav><a href="#ko">한국어</a><a href="#en">English</a></nav>
 
@@ -29,8 +29,9 @@ Contact · 문의: myh02020303@gmail.com</p>
 <p>앱은 Google 계정으로 로그인한 뒤 아래 정보를 서버에 저장합니다.</p>
 <ul>
 <li><b>계정 정보:</b> Google 로그인으로 받은 이메일 주소와 계정 번호. 비밀번호는 앱이 받지 않습니다. Google 계정의 이름이나 사진은 쓰지 않습니다.</li>
-<li><b>프로필:</b> 사용자가 정한 닉네임, 기기의 지역 설정에서 가져온 국가와 대륙, 사용자가 고른 연령대(선택)와 그 공개 여부, 앱 언어</li>
-<li><b>게임 기록:</b> 판 번호, 승패, 걸린 시간, 이동 수, 둔 수 전체, 점수, 연승, 앱 버전, 기록 시각</li>
+<li><b>프로필:</b> 사용자가 정한 닉네임, 기기의 지역 설정에서 가져온 국가와 대륙, 사용자가 고른 연령대와 그 공개 여부, 앱 언어</li>
+<li><b>게임 기록:</b> 판 번호, 승패, 걸린 시간, 이동 수, 둔 수 전체, 점수, 연승, 도전 판에 건 점수, 앱 버전, 기록 시각</li>
+<li><b>접속 상태:</b> 앱을 켜 두는 동안 1분마다 서버에 남기는 마지막 접속 시각</li>
 </ul>
 <p>연락처, 위치(GPS), 카메라, 마이크, 사진 · 파일, 광고 식별자는 모으지 않습니다.</p>
 
@@ -39,12 +40,12 @@ Contact · 문의: myh02020303@gmail.com</p>
 <li>로그인과 계정 관리</li>
 <li>기록 저장 (기기를 바꿔도 기록 유지)</li>
 <li>기록이 실제로 둔 수와 맞는지 서버에서 다시 확인하고, 순위 · 점수를 계산</li>
-<li>순위표 표시</li>
+<li>순위표 표시 (다른 플레이어가 지금 접속 중인지 표시 포함)</li>
 </ul>
 <p>광고, 마케팅, 판매에는 쓰지 않습니다.</p>
 
 <h3>3. 다른 사람에게 보이는 정보</h3>
-<p>순위표에는 <b>닉네임, 국가, 기록(연승 · 시간 · 이동 수 · 점수)과 날짜</b>가 다른 플레이어에게 공개됩니다. 연령대는 공개로 정한 경우에만 보입니다. 이메일 주소는 다른 사람에게 보이지 않습니다.</p>
+<p>순위표에는 <b>닉네임, 국가, 기록(연승 · 시간 · 이동 수 · 점수)과 날짜, 지금 접속 중인지 여부</b>가 다른 플레이어에게 공개됩니다. 연령대는 공개로 정한 경우에만 보입니다. 이메일 주소는 다른 사람에게 보이지 않습니다.</p>
 
 <h3>4. 저장 장소와 보호</h3>
 <p>정보는 Google의 Firebase 서비스(로그인 · 데이터베이스 · 서버 프로그램, 서울 지역)에 저장됩니다. Google은 개발자를 대신해 정보를 보관 · 처리할 뿐이며, 개발자는 정보를 다른 회사나 개인에게 팔거나 넘기지 않습니다. 앱과 서버 사이의 통신은 모두 암호화되며, 보안 규칙에 따라 사용자 본인만 자기 프로필과 게임 기록을 쓸 수 있습니다.</p>
@@ -80,8 +81,9 @@ Contact · 문의: myh02020303@gmail.com</p>
 <p>After you sign in with your Google account, the app stores the following on our server.</p>
 <ul>
 <li><b>Account:</b> the email address and account ID received from Google Sign-In. The app never receives your password, and it does not use your Google name or photo.</li>
-<li><b>Profile:</b> the nickname you choose, your country and continent taken from your device's region setting, your age group (optional) and whether it is public, and the app language</li>
-<li><b>Game records:</b> game number, win or loss, time, number of moves, the full list of moves, score, streak, app version, and time recorded</li>
+<li><b>Profile:</b> the nickname you choose, your country and continent taken from your device's region setting, your age group and whether it is public, and the app language</li>
+<li><b>Game records:</b> game number, win or loss, time, number of moves, the full list of moves, score, streak, points staked on a challenge game, app version, and time recorded</li>
+<li><b>Online status:</b> the time you were last active, saved to the server once a minute while the app is open</li>
 </ul>
 <p>We do not collect your contacts, GPS location, camera, microphone, photos and files, or advertising ID.</p>
 
@@ -90,12 +92,12 @@ Contact · 문의: myh02020303@gmail.com</p>
 <li>Sign-in and account management</li>
 <li>Saving your records (they stay with you when you change devices)</li>
 <li>Checking on the server that each record matches the moves actually played, and calculating rankings and scores</li>
-<li>Showing leaderboards</li>
+<li>Showing leaderboards (including whether other players are online now)</li>
 </ul>
 <p>We do not use your information for advertising or marketing, and we do not sell it.</p>
 
 <h3>3. What other players can see</h3>
-<p>Leaderboards show your <b>nickname, country, records (streak, time, moves, score) and dates</b> to other players. Your age group is shown only if you made it public. Your email address is never shown to others.</p>
+<p>Leaderboards show your <b>nickname, country, records (streak, time, moves, score), dates and whether you are online now</b> to other players. Your age group is shown only if you made it public. Your email address is never shown to others.</p>
 
 <h3>4. Where it is stored and how it is protected</h3>
 <p>Your information is stored with Google Firebase (authentication, database and server functions, Seoul region). Google only stores and processes it on our behalf; we do not sell or hand your information to any other company or person. All communication between the app and the server is encrypted, and security rules allow only you to write your own profile and game records.</p>
